@@ -1,0 +1,23 @@
+{
+    "name": "textcounter",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "description": "텍스트 글자 수를 실시간으로 세는 단일 페이지 웹앱",
+    "license": "ISC",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "react": "^19.2.8",
+        "react-dom": "^19.2.8"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.3.3",
+        "@vitejs/plugin-react": "^6.1.1",
+        "tailwindcss": "^4.3.3",
+        "vite": "^8.2.2"
+    }
+}
